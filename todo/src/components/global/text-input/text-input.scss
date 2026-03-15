@@ -1,0 +1,17 @@
+
+
+#todo-text-input{
+    display: initial;
+    margin: 15px 0;
+    padding: 15px;
+    border-style: solid;
+    background: none;
+}
+
+#todo-text-form{
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    margin: 15px;
+    width:calc(100% - 30px);
+}
